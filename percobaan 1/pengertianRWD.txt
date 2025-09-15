@@ -1,0 +1,39 @@
+RWD (Responsive Web Design) adalah pendekatan desain web yang bertujuan membuat halaman web dapat beradaptasi dan tampil optimal di berbagai ukuran layar dan perangkat.
+Pengertian RWD:
+Responsive Web Design adalah teknik desain dan development yang membuat website secara otomatis menyesuaikan layout, gambar, dan elemen lainnya berdasarkan ukuran layar perangkat yang digunakan (desktop, tablet, smartphone).
+Karakteristik Utama RWD:
+1. Fluid Grid System
+
+Layout menggunakan persentase, bukan pixel tetap
+Kolom dan elemen menyesuaikan lebar layar
+Contoh: width: 50% bukan width: 500px
+
+2. Flexible Images
+
+Gambar dapat menyesuaikan ukuran container
+Menggunakan CSS: max-width: 100%; height: auto;
+Mencegah gambar meluber dari container
+
+3. Media Queries
+
+Aturan CSS yang berbeda untuk ukuran layar berbeda
+Contoh:
+
+css@media (max-width: 768px) {
+    .container { width: 100%; }
+}
+Keuntungan RWD:
+
+Single Website: Satu website untuk semua perangkat
+SEO Friendly: Google lebih menyukai responsive design
+Cost Effective: Tidak perlu buat website terpisah untuk mobile
+Better UX: Pengalaman pengguna yang konsisten
+Easy Maintenance: Hanya maintain satu codebase
+
+Breakpoints Umum:
+
+Mobile: 320px - 768px
+Tablet: 768px - 1024px
+Desktop: 1024px ke atas
+
+RWD telah menjadi standar industri dalam web development modern.
